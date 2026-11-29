@@ -88,9 +88,9 @@ export default function AwardsPage() {
             e.target.className = 'w-1/2 h-1/2 m-auto object-contain p-4 opacity-50';
           }}
         />
-        <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1">
+        <div className="absolute bottom-1.5 left-1.5 right-1.5 sm:bottom-2.5 sm:left-2.5 sm:right-2.5 flex items-center justify-between gap-1">
           <span
-            className={`px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow-sm ${
+            className={`max-w-full truncate px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[8px] sm:text-[10px] font-bold uppercase tracking-normal sm:tracking-wider backdrop-blur-md shadow-sm ${
               badgeColor === 'emerald'
                 ? 'bg-emerald-950/90 text-copper-300 border border-copper-400/40'
                 : 'bg-copper-600/95 text-white border border-copper-300/40'

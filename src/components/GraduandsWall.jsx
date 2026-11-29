@@ -103,9 +103,11 @@ export default function GraduandsWall() {
                     loading="lazy"
                     className="w-full h-full object-cover object-top transform transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-emerald-950/90 text-copper-300 border border-copper-400/50 text-[10px] font-bold uppercase tracking-wider flex items-center gap-1 backdrop-blur-sm">
-                    <Award className="w-3 h-3 text-copper-400 shrink-0" />
-                    <span className="truncate">{honoree.rank}</span>
+                  <div className="absolute bottom-1.5 left-1.5 right-1.5 sm:bottom-2.5 sm:left-2.5 sm:right-2.5 flex">
+                    <div className="max-w-full px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md bg-emerald-950/90 text-copper-300 border border-copper-400/50 text-[8px] sm:text-[10px] font-bold uppercase tracking-normal sm:tracking-wider flex items-center gap-1 backdrop-blur-sm">
+                      <Award className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-copper-400 shrink-0" />
+                      <span className="truncate">{honoree.rank}</span>
+                    </div>
                   </div>
                 </div>
                 <div className="p-3.5 bg-emerald-950/80 border-t border-emerald-800/80">
