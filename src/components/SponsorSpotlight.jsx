@@ -97,17 +97,27 @@ export default function SponsorSpotlight() {
               </div>
 
               {/* Special Recognition Callout Box */}
-              <div className="bg-emerald-950/90 border border-copper-400/50 rounded-2xl p-4 sm:p-5 shrink-0 lg:w-72 shadow-lg">
+              <div className="bg-emerald-950/90 border border-copper-400/50 rounded-2xl p-4 sm:p-5 shrink-0 lg:w-72 shadow-lg space-y-2.5">
                 <div className="flex items-center gap-2 text-copper-400 text-[11px] font-bold uppercase tracking-wider">
                   <Sparkles className="w-4 h-4 shrink-0" />
-                  <span>43rd Dynamo Honor</span>
+                  <span>43rd Dynamo Sponsorship</span>
                 </div>
-                <div className="mt-1.5 text-xl sm:text-2xl font-serif font-black text-white">
-                  ₦500,000 Prize
+                <div>
+                  <div className="text-xl sm:text-2xl font-serif font-black text-white">
+                    ₦1.5 Million
+                  </div>
+                  <p className="text-[11px] text-stone-300 font-sans">
+                    Donated to the 43rd Dynamo Committee
+                  </p>
                 </div>
-                <p className="mt-1 text-[11px] text-stone-300 font-sans leading-snug">
-                  Awarded at the 43rd EEE Balewite Dynamo magazine launch & celebration in recognition of academic and engineering excellence.
-                </p>
+                <div className="pt-2 border-t border-emerald-800/80">
+                  <div className="text-base sm:text-lg font-serif font-bold text-copper-300">
+                    ₦500,000
+                  </div>
+                  <p className="text-[11px] text-stone-300 font-sans">
+                    Awarded to the Best Graduating Student
+                  </p>
+                </div>
               </div>
             </div>
           </div>

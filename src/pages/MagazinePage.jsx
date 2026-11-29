@@ -132,20 +132,42 @@ export default function MagazinePage() {
 
   const currentSpreadArticle = magazineArticles[currentPage] || magazineArticles[0];
 
-  const categories = [
-    'All',
-    'Editorial',
-    "Dean's Address",
-    "HOD's Address",
-    'Valedictory Spotlight',
-    'Technical Paper',
-    'Faculty Interview',
-    'Capstone Project',
-    'Goodwill Message'
+  const sectionGroups = [
+    {
+      id: 'Speeches & Editorial',
+      subtitle: 'Editorial Note, Dean & HOD Addresses, and Valedictory Spotlight',
+      categories: ['Editorial', "Dean's Address", "HOD's Address", 'Valedictory Spotlight']
+    },
+    {
+      id: 'Technical Papers',
+      subtitle: 'Research Articles & Engineering Perspectives',
+      categories: ['Technical Paper']
+    },
+    {
+      id: 'Faculty Interviews',
+      subtitle: 'Conversations with Departmental Lecturers & Mentors',
+      categories: ['Faculty Interview']
+    },
+    {
+      id: 'Capstone Projects',
+      subtitle: 'Featured Final-Year Engineering Prototypes',
+      categories: ['Capstone Project']
+    },
+    {
+      id: 'Goodwill & Award Messages',
+      subtitle: 'Class Goodwill & Special Recognition Reflections',
+      categories: ['Goodwill Message', 'Award Message']
+    }
   ];
 
+  const categories = ['All', ...sectionGroups.map((g) => g.id)];
+
+  const activeGroup = sectionGroups.find((g) => g.id === selectedCategory);
+
   const filteredArticles = magazineArticles.filter((art) => {
-    const matchesCategory = selectedCategory === 'All' || art.category === selectedCategory;
+    const matchesCategory =
+      selectedCategory === 'All' ||
+      (activeGroup ? activeGroup.categories.includes(art.category) : art.category === selectedCategory);
     const matchesQuery =
       art.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
       art.author.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -456,8 +478,8 @@ export default function MagazinePage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {filteredArticles.map((art) => (
+            {(() => {
+              const renderArticleCard = (art) => (
                 <article
                   key={art.id}
                   onClick={() => openFullArticle(art)}
@@ -505,8 +527,45 @@ export default function MagazinePage() {
                     </span>
                   </div>
                 </article>
-              ))}
-            </div>
+              );
+
+              if (selectedCategory === 'All' && !searchQuery.trim()) {
+                return (
+                  <div className="space-y-12">
+                    {sectionGroups.map((group) => {
+                      const items = filteredArticles.filter((art) =>
+                        group.categories.includes(art.category)
+                      );
+                      if (items.length === 0) return null;
+                      return (
+                        <section key={group.id} className="space-y-4">
+                          <div className="flex items-end justify-between border-b border-stone-200 pb-2.5">
+                            <div>
+                              <h2 className="text-xl sm:text-2xl font-serif font-bold text-emerald-950">
+                                {group.id}
+                              </h2>
+                              <p className="text-xs text-stone-500 font-sans">{group.subtitle}</p>
+                            </div>
+                            <span className="text-xs font-mono font-bold text-copper-700 bg-copper-50 border border-copper-200 px-2.5 py-0.5 rounded-md">
+                              {items.length} {items.length === 1 ? 'item' : 'items'}
+                            </span>
+                          </div>
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            {items.map(renderArticleCard)}
+                          </div>
+                        </section>
+                      );
+                    })}
+                  </div>
+                );
+              }
+
+              return (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {filteredArticles.map(renderArticleCard)}
+                </div>
+              );
+            })()}
           </div>
         )}
 
