@@ -33,6 +33,14 @@
       "image": "/images/graduand_104.jpg"
     },
     {
+      "id": "dist_6",
+      "rank": "Best Electrical Student",
+      "title": "Best Graduating Electrical Student",
+      "recipient": "Abdulliadi Abdulbaki",
+      "type": "Academic Distinction",
+      "image": "/images/graduand_001.jpg"
+    },
+    {
       "id": "dist_5",
       "rank": "Special Distinction",
       "title": "Award of Recognition for Females in Engineering",
@@ -43,6 +51,14 @@
     }
   ],
   "faculty_and_partners": [
+    {
+      "id": "fac_0",
+      "title": "Outstanding Faculty Leadership Award",
+      "recipient": "Prof. Y. S. Haruna",
+      "subtitle": "Dean, Faculty of Engineering & Engineering Technology",
+      "type": "Faculty Leadership",
+      "image": "/images/staff/prof_y_s_haruna.jpg"
+    },
     {
       "id": "fac_1",
       "title": "Outstanding Departmental Leadership Award",
@@ -150,9 +166,45 @@
       "recipient": "Abubakar Ismail",
       "type": "Academic Support",
       "image": "/images/graduand_132.jpg"
+    },
+    {
+      "id": "lead_15",
+      "title": "Best Graduating Coach",
+      "recipient": "AbdulKareem Olayiwola Bilal",
+      "type": "Sports Leadership",
+      "image": "/images/graduand_053.jpg"
     }
   ],
   "innovation_and_creative": [
+    {
+      "id": "inn_1",
+      "title": "Entrepreneur of the Year",
+      "recipient": "Olabisi Faruk (Coded)",
+      "type": "Entrepreneurship",
+      "image": "/images/graduand_033.jpg"
+    },
+    {
+      "id": "inn_2",
+      "title": "Crypto Trader of the Year",
+      "recipient": "Olabisi Faruk (Coded)",
+      "type": "FinTech & Digital Assets",
+      "image": "/images/graduand_033.jpg"
+    },
+    {
+      "id": "inn_3",
+      "title": "Web3 Personality of the Year",
+      "recipient": "Muktar Faruq Mohammed",
+      "type": "Web3 & Innovation",
+      "image": "/atbu_crest.png",
+      "isCrest": true
+    },
+    {
+      "id": "inn_4",
+      "title": "Digital Personality",
+      "recipient": "Suleiman Abdulazeez",
+      "type": "Digital Media & Tech",
+      "image": "/images/graduand_085.jpg"
+    },
     {
       "id": "inn_15",
       "title": "Outstanding Technical Contribution Award",
@@ -197,6 +249,13 @@
     }
   ],
   "culture_and_personality": [
+    {
+      "id": "cult_24",
+      "title": "Departmental Footballer of the Year",
+      "recipient": "Samuel Sarki David",
+      "type": "Sports Excellence",
+      "image": "/images/graduand_160.jpg"
+    },
     {
       "id": "cult_21",
       "title": "Most Active Student",
