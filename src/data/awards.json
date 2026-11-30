@@ -33,14 +33,6 @@
       "image": "/images/graduand_104.jpg"
     },
     {
-      "id": "dist_6",
-      "rank": "Best Electrical Student",
-      "title": "Best Graduating Electrical Student",
-      "recipient": "Abdulliadi Abdulbaki",
-      "type": "Academic Distinction",
-      "image": "/images/graduand_001.jpg"
-    },
-    {
       "id": "dist_5",
       "rank": "Special Distinction",
       "title": "Award of Recognition for Females in Engineering",
@@ -195,8 +187,7 @@
       "title": "Web3 Personality of the Year",
       "recipient": "Muktar Faruq Mohammed",
       "type": "Web3 & Innovation",
-      "image": "/atbu_crest.png",
-      "isCrest": true
+      "image": "/images/graduand_157.jpg"
     },
     {
       "id": "inn_4",
